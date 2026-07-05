@@ -1,10 +1,10 @@
-# Log File Analyzer (Python)
+# Log File Analyzer (C++)
 
 ## Overview
 
-The Log File Analyzer is a Python-based utility application designed to process and analyze application log files efficiently. The system parses log entries, extracts meaningful information, identifies patterns, and generates useful insights that assist developers in debugging, monitoring, and troubleshooting software applications.
+The Log File Analyzer is a console-based application developed in C++ that reads and analyzes log files to extract useful information such as errors, warnings, and other log entries. The system processes log files, identifies patterns, and generates meaningful insights that assist in debugging and monitoring applications.
 
-This project was developed as part of academic coursework to demonstrate practical implementation of file handling, data processing, automation, and command-line application development using Python.
+This project was developed as part of academic coursework to demonstrate practical implementation of file handling, string processing, and problem-solving techniques using C++.
 
 ---
 
@@ -12,36 +12,35 @@ This project was developed as part of academic coursework to demonstrate practic
 
 ### Log Processing
 
-* Read and parse log files efficiently
-* Process large log datasets
-* Extract important information from log entries
-* Support structured and unstructured log formats
+* Read and process log files
+* Parse log entries efficiently
+* Handle large text-based log files
+* Extract relevant information from logs
 
 ### Analysis Features
 
-* Identify errors, warnings, and informational messages
-* Filter logs based on different criteria
-* Generate summaries and statistics
-* Detect recurring issues and patterns
-* Provide insights for debugging and monitoring
+* Identify error and warning messages
+* Filter and categorize log entries
+* Detect recurring patterns and issues
+* Generate summaries and useful statistics
 
 ### Utility Features
 
-* Command-line interface (CLI)
-* Automated log processing
-* Extensible and modular design
-* Easy-to-use workflow
+* Menu-driven console interface
+* Automated log file analysis
+* Simple and user-friendly workflow
+* Modular and extensible design
 
 ---
 
 ## Technologies Used
 
-* Python
-* File Handling
-* Regular Expressions (Regex)
-* Data Structures and Algorithms
-* Command-Line Interface (CLI)
-* Standard Python Libraries
+* C++
+* Object-Oriented Programming (OOP)
+* File Handling (`fstream`)
+* String Manipulation
+* Standard Template Library (STL)
+* Dev-C++
 
 ---
 
@@ -50,57 +49,45 @@ This project was developed as part of academic coursework to demonstrate practic
 ```text
 Log-file-analyzer
 │
-├── src/
-├── logs/
-├── reports/
-├── main.cpp
-├── requirements.txt
-└── README.md
+├── Source Files
+│   └── LogFileAnalyzer.cpp
+├── Sample Log Files
+├── README.md
+└── Project Files
 ```
 
 ---
 
 ## Requirements
 
-* Python 3.8 or above
-* Required libraries listed in `requirements.txt`
-
----
-
-## Installation and Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/log-file-analyzer-python.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd log-file-analyzer-python
-```
-
-### 3. Install Required Dependencies
-
-```bash
-pip install -r requirements.txt
-```
+* Dev-C++
+* C++ Compiler (GCC/G++)
+* Windows Operating System
 
 ---
 
 ## How to Run
 
-Run the application:
+### Using Dev-C++
+
+1. Open Dev-C++.
+2. Open the project source file (`.cpp`) or project file (`.dev`).
+3. Build and compile the project.
+4. Run the application.
+5. Provide the log file when prompted and view the generated analysis.
+
+### Using g++
+
+Compile the program:
 
 ```bash
-python main.py
+g++ LogFileAnalyzer.cpp -o log_analyzer
 ```
 
-If the application accepts a log file as input:
+Run the executable:
 
 ```bash
-python main.py logs/application.log
+./log_analyzer
 ```
 
 ---
@@ -109,10 +96,10 @@ python main.py logs/application.log
 
 1. Read the log file.
 2. Parse individual log entries.
-3. Extract relevant information.
-4. Identify errors, warnings, and patterns.
-5. Generate summaries and reports.
-6. Present useful insights to the user.
+3. Extract important information.
+4. Identify errors and warnings.
+5. Generate summaries and statistics.
+6. Display results to the user.
 
 ---
 
@@ -120,26 +107,24 @@ python main.py logs/application.log
 
 Through this project, I gained hands-on experience with:
 
-* File Handling in Python
-* Log Parsing and Analysis
-* Pattern Matching using Regular Expressions
-* Data Processing and Automation
-* Command-Line Application Development
-* Debugging and Monitoring Techniques
-* Designing Utility and Developer Tools
+* File Handling in C++
+* String Processing and Parsing
+* Standard Template Library (STL)
+* Console Application Development
+* Debugging and Log Analysis Techniques
+* Problem Solving and Algorithm Design
+* Building Utility-Based Software Applications
 
 ---
 
 ## Future Improvements
 
 * Real-time log monitoring
-* Interactive dashboards and visualizations
-* Export reports to CSV and PDF
-* Support for additional log formats
-* Web-based interface
-* Integration with monitoring systems
-* Machine learning-based anomaly detection
-
+* Support for multiple log file formats
+* Search and filtering capabilities
+* Export reports to text or CSV files
+* Graphical User Interface (GUI)
+* Advanced pattern detection and analytics
 
 ---
 
